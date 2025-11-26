@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+}
+body {
+
+    background: linear-gradient(to right, #4090ff, #34F4FF);
+}
+
+header {
+    background: linear-gradient(to right, #2E4BE8, #2EADE8);
+    text-align: center;
+    padding: 30px 0;
+    color: white;
+}
+header h1 {
+    margin: 0;
+    font-size: 40px;
+    font-weight: 900;
+}
+
+header nav {
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 5px;
+    font-weight: bold;
+}
+
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 30px 0;
+}
+
+section {
+    width: 65%;
+    background: white;
+    padding: 25px;
+    border-radius: 5px;
+}
+
+section h2 {
+    text-align: center;
+    color: #1d4bcc;
+    margin: 20px;
+}
+
+section p {
+    line-height: 1.5;
+}
+
+
+section img {
+    width: 100%;
+    margin: 20px 0;
+    border-radius: 4px;
+}
+
+
+.caixa {
+    background: #d3d3d3;
+    padding: 15px;
+    border-radius: 4px;
+    margin: 20px 0;
+}
+
+.caixa h3 {
+    margin-top: 0;
+}
+
+.caixa a {
+    color: #1d4bcc;
+}
+
+.img-pessoa {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.img-pessoa img {
+    max-width: 350px;
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #00000033;
+}
